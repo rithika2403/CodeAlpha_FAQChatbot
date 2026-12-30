@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    background-color: lightblue;
+    text-align: center;
+    padding: 50px;
+}
+
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: auto;
+}
+
+input {
+    padding: 12px;
+    width: 60%;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#answer {
+    color: green;
+    font-size: 18px;
+}
